@@ -23,6 +23,19 @@ public class DecisionResult {
         // KKB verilerini olustur
         CustomerData customerData = new CustomerData();
 
+                /*
+         * KKB VERILERINI SETTER METOTLARI ILE DEGISTIREREK FARKLI SENARYOLARI GORME AMACLI EKLENMIS BLOKTUR. (Encapsulation)
+		*/
+        
+         customerData.setKkbScore(950);
+         customerData.setHasDelay(true);
+         customerData.setHasLegalFollowUp(true);
+         customerData.setTotalLoanBalance(250000);
+         customerData.setTotalMonthlyInstallment(15000);
+         customerData.setCreditCardRisk(40000);
+         customerData.setOverdraftRisk(10000);
+         
+
         // Gelir tahmini
         IncomeEstimation incomeModel = new IncomeEstimation();
 
